@@ -2,6 +2,8 @@
 title: LazyAdmin
 categories: [THM Writeups]
 tags: [thm,pentest]
+image: https://i.imgur.com/bReNuXL.png
+description: "TryHackMe LazyAdmin walkthrough: SweetRice CMS enumeration, MySQL credentials recovered from a backup file, and privilege escalation to root."
 ---
 
 I performed an Nmap scan to thoroughly assess the network's security posture and identify any open ports. This detailed analysis helps in understanding potential vulnerabilities and securing the network effectively.

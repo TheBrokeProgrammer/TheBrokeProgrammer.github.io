@@ -2,6 +2,8 @@
 title: Pickle Rick
 categories: [THM Writeups]
 tags: [thm,pentest]
+image: https://i.imgur.com/yw2LeM0.png
+description: "TryHackMe Pickle Rick walkthrough: web enumeration against the Rick and Morty portal, the three ingredients, and privilege escalation with sudo."
 ---
 ![Imgur](https://i.imgur.com/yw2LeM0.png)
 

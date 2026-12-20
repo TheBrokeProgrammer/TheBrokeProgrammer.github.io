@@ -2,6 +2,8 @@
 title: Simple CTF
 categories: [THM Writeups]
 tags: [thm,pentest]
+image: https://i.imgur.com/GqAQFMV.png
+description: "TryHackMe Simple CTF walkthrough: service enumeration, credential discovery, and privilege escalation to root."
 ---
 
 

@@ -2,6 +2,8 @@
 title: CompTIA Security+ 
 categories: [Reviewer For Certs]
 tags: [cc, sec+]
+description: "Study notes for the CompTIA Security+ exam: security roles, the CIA triad, risk frameworks, and the domain concepts reviewed for the certification."
+pin: true
 ---
 # CompTIA Security+ Full Course Intro to Security+
 
@@ -505,8 +507,6 @@ The shift in perspective regarding Indicators of Compromise (IoCs) involves tran
 
 #### Threat Modeling
 Attacks, Signatures, Reputation, IoCs and more...
-
-![[Pasted image 20231109123158.png]]
 * STIX and SDOs
 1. **STIX (Structured Threat Information eXpression)**:
     
@@ -728,8 +728,6 @@ These are simplified examples, and Nmap offers a wide range of options and featu
         `host example.com`
         
 4. **Zone Transfer:**
-    ![[Pasted image 20231116233710.png]]
-    
     - **Description:** Zone transfer is a mechanism where a secondary DNS server can request a copy of the entire DNS zone from a primary DNS server. This can potentially reveal a list of all domain names and their corresponding IP addresses.
     - **Example:** Zone transfers are not typically initiated manually but are rather a configuration between DNS servers.
 5. **dnsenum:**

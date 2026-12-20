@@ -2,6 +2,8 @@
 title: Crack The Hash
 categories: [THM Writeups]
 tags: [thm,pentest]
+image: https://i.imgur.com/bZWDl8z.png
+description: "Hash identification and offline cracking with hashcat and the RockYou wordlist, covering MD5, SHA-family and bcrypt hashes from the TryHackMe Crack the Hash room."
 ---
 
 https://hashcat.net/wiki/doku.php?id=example_hashes
