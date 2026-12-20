@@ -110,6 +110,9 @@ pwa:
 
 paginate: 10
 
+# Pagination URL shape. Without this the pager emits /page2 (a 301 hop).
+paginate_path: "/page/:num/"
+
 # The base URL of your site
 baseurl: ""
 
