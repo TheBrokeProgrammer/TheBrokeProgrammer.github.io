@@ -7,21 +7,20 @@ order: 5
 ## TryHackMe Badges
 
 <p align="center">
-  <script src="https://tryhackme.com/badge/t/fae5b5d6168de95fffd4dbc55ca0cfcfeb076efa2f5c4c06370b33484facce7d4c780522002ecb30bcab970ed6ee0e44?theme=dark"></script>
-  <noscript>
-    <a href="https://tryhackme.com/p/Hams3c">
-      <img src="/assets/img/badges/tryhackme-hams3c.png" alt="Hams3c on TryHackMe" width="249" height="58">
-    </a>
-  </noscript>
+  <a href="https://tryhackme.com/p/Hams3c">
+    <img src="/assets/img/badges/tryhackme-hams3c.png" alt="Hams3c on TryHackMe" width="249" height="58">
+  </a>
 </p>
 
-<!-- Live TryHackMe profile badge (token-based script embed, dark theme). The endpoint sits
-     behind Vercel's anti-bot challenge, which answers HTTP 429 with a "Vercel Security
-     Checkpoint" page to datacenter IPs - including this build host - so the badge can only
-     be confirmed from a residential browser. The CSP in _includes/head.html therefore allows
-     the script host (script-src) and the badge image host (img-src). If it ever renders blank
-     for visitors, swap in the self-hosted snapshot, which is kept for that reason:
-       curl -o assets/img/badges/tryhackme-hams3c.png https://tryhackme-badges.s3.amazonaws.com/Hams3c.png -->
+<!-- The live token script embed was tried and pulled back: with the site CSP opened for it
+     (script-src/frame-src https://tryhackme.com) the card it rendered named a different
+     profile (username "Linae"), so the token is not this account's badge id. The endpoint is
+     also flaky - /badge/t/<token> answers 429 (Vercel Security Checkpoint) to datacenter IPs
+     and /embed answers HTTP 500 INTERNAL_UNEXPECTED_ERROR. Badge above = verified snapshot of
+     this account (Hams3c, [0xB][Master], 20,480 points); refresh with:
+       curl -o assets/img/badges/tryhackme-hams3c.png https://tryhackme-badges.s3.amazonaws.com/Hams3c.png
+     For a live badge, use the correct badge id from the account's own profile page (the
+     embed is an iframe: https://tryhackme.com/badge/t/<id>/embed?theme=dark). -->
 
 
 ## WHOAMI
