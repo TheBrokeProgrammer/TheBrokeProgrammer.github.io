@@ -4,10 +4,19 @@ icon: fas fa-info-circle
 order: 5
 ---
 
-## TryHackMe Badges 
+## TryHackMe Badges
 
-<!-- TryHackMe badge embed removed: the endpoint now returns a bot-checkpoint page.
-     Paste a fresh embed from TryHackMe here if you want the badge back. -->
+<p align="center">
+  <a href="https://tryhackme.com/p/Hams3c">
+    <img src="/assets/img/badges/tryhackme-hams3c.png" alt="Hams3c on TryHackMe" width="249" height="58">
+  </a>
+</p>
+
+<!-- The live <script src="https://tryhackme.com/badge/t/..."> embed is not used here: the
+     endpoint returns a bot-checkpoint/error page to plain requests, and the site CSP
+     (script-src/img-src 'self' + jsdelivr) blocks third-party script and image origins.
+     The badge above is a self-hosted snapshot; refresh it with:
+       curl -o assets/img/badges/tryhackme-hams3c.png https://tryhackme-badges.s3.amazonaws.com/Hams3c.png -->
 
 
 ## WHOAMI
