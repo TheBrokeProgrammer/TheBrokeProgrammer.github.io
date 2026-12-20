@@ -7,15 +7,20 @@ order: 5
 ## TryHackMe Badges
 
 <p align="center">
-  <a href="https://tryhackme.com/p/Hams3c">
-    <img src="/assets/img/badges/tryhackme-hams3c.png" alt="Hams3c on TryHackMe" width="249" height="58">
-  </a>
+  <script src="https://tryhackme.com/badge/t/fae5b5d6168de95fffd4dbc55ca0cfcfeb076efa2f5c4c06370b33484facce7d4c780522002ecb30bcab970ed6ee0e44?theme=dark"></script>
+  <noscript>
+    <a href="https://tryhackme.com/p/Hams3c">
+      <img src="/assets/img/badges/tryhackme-hams3c.png" alt="Hams3c on TryHackMe" width="249" height="58">
+    </a>
+  </noscript>
 </p>
 
-<!-- The live <script src="https://tryhackme.com/badge/t/..."> embed is not used here: the
-     endpoint returns a bot-checkpoint/error page to plain requests, and the site CSP
-     (script-src/img-src 'self' + jsdelivr) blocks third-party script and image origins.
-     The badge above is a self-hosted snapshot; refresh it with:
+<!-- Live TryHackMe profile badge (token-based script embed, dark theme). The endpoint sits
+     behind Vercel's anti-bot challenge, which answers HTTP 429 with a "Vercel Security
+     Checkpoint" page to datacenter IPs - including this build host - so the badge can only
+     be confirmed from a residential browser. The CSP in _includes/head.html therefore allows
+     the script host (script-src) and the badge image host (img-src). If it ever renders blank
+     for visitors, swap in the self-hosted snapshot, which is kept for that reason:
        curl -o assets/img/badges/tryhackme-hams3c.png https://tryhackme-badges.s3.amazonaws.com/Hams3c.png -->
 
 
