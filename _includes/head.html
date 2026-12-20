@@ -11,13 +11,13 @@
     content="width=device-width, user-scalable=no initial-scale=1, shrink-to-fit=no, viewport-fit=cover"
   >
 
-  <!-- Content Security Policy: no third-party script/style beyond the pinned CDN,
-       images only from this origin. 'unsafe-inline' is required because the theme
-       emits inline scripts (search bootstrap, structured data). A third-party badge
-       embed needs its host added to script-src/frame-src/img-src here first. -->
+  <!-- Content Security Policy: no third-party script/style beyond the pinned CDN; images
+       from this origin plus TryHackMe's badge image CDN (the About page badge). 'unsafe-inline'
+       is required because the theme emits inline scripts (search bootstrap, structured data).
+       Any further third-party embed needs its host added here first. -->
   <meta
     http-equiv="Content-Security-Policy"
-    content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com; font-src 'self' data: https://cdn.jsdelivr.net https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'; upgrade-insecure-requests"
+    content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com; font-src 'self' data: https://cdn.jsdelivr.net https://fonts.gstatic.com; img-src 'self' data: https://cdn-images.tryhackme.com; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'; upgrade-insecure-requests"
   >
   <meta name="referrer" content="strict-origin-when-cross-origin">
 

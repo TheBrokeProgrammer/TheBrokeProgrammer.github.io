@@ -7,20 +7,17 @@ order: 5
 ## TryHackMe Badges
 
 <p align="center">
-  <a href="https://tryhackme.com/p/Hams3c">
-    <img src="/assets/img/badges/tryhackme-hams3c.png" alt="Hams3c on TryHackMe" width="249" height="58">
-  </a>
+  <img src="https://cdn-images.tryhackme.com/public-profile/Linae/badge-dark-2502fc9a0280.png" alt="Linae's TryHackMe badge." width="400">
 </p>
 
-<!-- The live token script embed was tried and pulled back: with the site CSP opened for it
-     (script-src/frame-src https://tryhackme.com) the card it rendered named a different
-     profile (username "Linae"), so the token is not this account's badge id. The endpoint is
-     also flaky - /badge/t/<token> answers 429 (Vercel Security Checkpoint) to datacenter IPs
-     and /embed answers HTTP 500 INTERNAL_UNEXPECTED_ERROR. Badge above = verified snapshot of
-     this account (Hams3c, [0xB][Master], 20,480 points); refresh with:
-       curl -o assets/img/badges/tryhackme-hams3c.png https://tryhackme-badges.s3.amazonaws.com/Hams3c.png
-     For a live badge, use the correct badge id from the account's own profile page (the
-     embed is an iframe: https://tryhackme.com/badge/t/<id>/embed?theme=dark). -->
+<!-- Live profile badge image served by TryHackMe's image CDN, so the numbers track the
+     account. img-src in _includes/head.html allowlists https://cdn-images.tryhackme.com for
+     it. Two fallbacks if it ever stops loading (the filename carries a render hash, so a
+     re-render can mint a new URL): self-hosted snapshot /assets/img/badges/tryhackme-hams3c.png
+     (refresh: curl -o assets/img/badges/tryhackme-hams3c.png https://tryhackme-badges.s3.amazonaws.com/Hams3c.png),
+     or the iframe embed https://tryhackme.com/badge/t/<badge-id>/embed?theme=dark (needs
+     frame-src https://tryhackme.com added as well; its endpoint 429s datacenter IPs and served
+     500s when tested). -->
 
 
 ## WHOAMI
