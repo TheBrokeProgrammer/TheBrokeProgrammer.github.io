@@ -1,9 +1,10 @@
 ---
-title: "The Full Transform - Huntress CTF 2026 Day 31"
+title: "The Full Transform"
 date: 2026-10-31 13:41:35 +0000
 categories: [Huntress CTF 2026]
 tags: [huntress, ctf, script-analysis, single-solve]
 description: "Decoding a 192-fixture XSLT-led script-analysis bundle into 1,846 descriptor-derived answers on Huntress CTF 2026 Day 31."
+image: /assets/img/covers/the-full-transform.jpg
 ---
 
 ## The challenge

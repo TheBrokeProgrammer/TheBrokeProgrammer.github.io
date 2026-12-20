@@ -1,9 +1,10 @@
 ---
-title: "Family Resemblance - Huntress CTF 2026 Day 28"
+title: "Family Resemblance"
 date: 2026-10-28 13:20:06 +0000
 categories: [Huntress CTF 2026]
 tags: [huntress, ctf, binary-reverse-engineering, single-solve]
 description: "Clustering a 28-day binary catalogue into one real family by decoding the shared HCFG config record while excluding the look-alike false friend, and re-proving it on a re-seeded time-trial draw."
+image: /assets/img/covers/family-resemblance.jpg
 ---
 
 ## The challenge

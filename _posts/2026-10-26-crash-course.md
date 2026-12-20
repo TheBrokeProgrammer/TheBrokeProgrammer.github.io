@@ -1,9 +1,10 @@
 ---
-title: "Crash Course - Huntress CTF 2026 Day 26"
+title: "Crash Course"
 date: 2026-10-26 13:25:53 +0000
 categories: [Huntress CTF 2026]
 tags: [huntress, ctf, binary-reverse-engineering, single-solve]
 description: "Triage of a synthetic JVM crash delivered as a ten-method JAR: recovering the faulting frame and the shared HCFG config from a 312-field bundle on Huntress CTF 2026 Day 26."
+image: /assets/img/covers/crash-course.jpg
 ---
 
 ## The challenge

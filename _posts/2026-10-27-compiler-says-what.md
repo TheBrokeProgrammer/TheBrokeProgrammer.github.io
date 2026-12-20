@@ -1,9 +1,10 @@
 ---
-title: "Compiler Says What - Huntress CTF 2026 Day 27"
+title: "Compiler Says What"
 date: 2026-10-27 13:19:34 +0000
 categories: [Huntress CTF 2026]
 tags: [huntress, ctf, binary-reverse-engineering, single-solve]
 description: "Attributing a two-member weaponized ELF pair to its compilers and recovering a shared HCFG config, answered as a 324-field bundle on Huntress CTF 2026 Day 27."
+image: /assets/img/covers/compiler-says-what.jpg
 ---
 
 ## The challenge

@@ -1,9 +1,10 @@
 ---
-title: "Page Me Maybe - Huntress CTF 2026 Day 23"
+title: "Page Me Maybe"
 date: 2026-10-25 16:22:10 +0000
 categories: [Huntress CTF 2026]
 tags: [huntress, ctf, metadata-forensics, single-solve]
 description: "Recovering sqlite.page_size_bytes from an encrypted evidence bundle during Huntress CTF 2026 Day 23 in the metadata forensics lane."
+image: /assets/img/covers/page-me-maybe.jpg
 ---
 
 ## The challenge

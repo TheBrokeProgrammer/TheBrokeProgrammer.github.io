@@ -1,9 +1,10 @@
 ---
-title: "Campaign Trail - Huntress CTF 2026 Day 30"
+title: "Campaign Trail"
 date: 2026-10-30 13:16:02 +0000
 categories: [Huntress CTF 2026]
 tags: [huntress, ctf, binary-reverse-engineering, single-solve]
 description: "Day 30's Campaign Trail packed 30 toolchain specimens into one evidence.zip and hid a single cross-stage campaign graph behind CRC32-gated records."
+image: /assets/img/covers/campaign-trail.jpg
 ---
 
 ## The challenge

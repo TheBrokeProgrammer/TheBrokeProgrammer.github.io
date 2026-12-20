@@ -1,9 +1,10 @@
 ---
-title: "Fraternal Twins - Huntress CTF 2026 Day 29"
+title: "Fraternal Twins"
 date: 2026-10-29 13:08:34 +0000
 categories: [Huntress CTF 2026]
 tags: [huntress, ctf, binary-reverse-engineering, single-solve]
 description: "Diffing two optimisation-level variants of one ELF64 binary and recovering the shared, CRC32-validated configuration record the Game Master graded."
+image: /assets/img/covers/fraternal-twins.jpg
 ---
 
 ## The challenge

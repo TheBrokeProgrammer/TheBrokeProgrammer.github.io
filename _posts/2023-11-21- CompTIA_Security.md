@@ -3,7 +3,6 @@ title: CompTIA Security+
 categories: [Reviewer For Certs]
 tags: [cc, sec+]
 description: "Study notes for the CompTIA Security+ exam: security roles, the CIA triad, risk frameworks, and the domain concepts reviewed for the certification."
-pin: true
 ---
 # CompTIA Security+ Full Course Intro to Security+
 

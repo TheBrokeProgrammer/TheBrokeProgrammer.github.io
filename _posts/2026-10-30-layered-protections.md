@@ -1,9 +1,10 @@
 ---
-title: "Layered Protections - Huntress CTF 2026 Day 30"
+title: "Layered Protections"
 date: 2026-10-30 13:16:06 +0000
 categories: [Huntress CTF 2026]
 tags: [huntress, ctf, mobile-android, single-solve]
 description: "A metadata-only Android APK whose answer lived in a layered static decode, one XOR schedule stacked on a byte reversal, recovered by exhaustive search instead of by decompiling the app."
+image: /assets/img/covers/layered-protections.jpg
 ---
 
 ## The challenge

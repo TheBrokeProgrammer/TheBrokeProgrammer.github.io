@@ -1,9 +1,10 @@
 ---
-title: "Spot the Difference - Huntress CTF 2026 Day 24"
+title: "Spot the Difference"
 date: 2026-10-25 18:56:52 +0000
 categories: [Huntress CTF 2026]
 tags: [huntress, ctf, binary-reverse-engineering, single-solve]
 description: "Patch-diffing the Day 24 binary lane: a paired vulnerable/corrected JAR whose shared HCFG config is recovered from every classfile constant pool."
+image: /assets/img/covers/spot-the-difference.jpg
 ---
 
 ## The challenge
