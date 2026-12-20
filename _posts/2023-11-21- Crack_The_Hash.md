@@ -2,7 +2,7 @@
 title: Crack The Hash
 categories: [THM Writeups]
 tags: [thm,pentest]
-image: https://i.imgur.com/bZWDl8z.png
+image: /assets/img/uploads/bZWDl8z.png
 description: "Hash identification and offline cracking with hashcat and the RockYou wordlist, covering MD5, SHA-family and bcrypt hashes from the TryHackMe Crack the Hash room."
 ---
 
@@ -14,7 +14,7 @@ or use hashid to identify the right id to use in the hash.
 ```
 hashcat -m 0 -a 0 hash.txt /usr/local/bin/rockyou.txt
 ```
-![img](https://i.imgur.com/bZWDl8z.png)
+![img](/assets/img/uploads/bZWDl8z.png)
 **Outcome:** Successfully cracked. 
 **Thoughts:** This MD5 hash was successfully cracked using the RockYou wordlist, demonstrating the vulnerability of MD5 to common password lists.
 
@@ -23,7 +23,7 @@ hashcat -m 0 -a 0 hash.txt /usr/local/bin/rockyou.txt
 ```
 hashcat -m 100 -a 0 hash.txt /usr/local/bin/rockyou.txt
 ```
-![img](https://i.imgur.com/pFSPEQi.png)
+![img](/assets/img/uploads/pFSPEQi.png)
 **Outcome:** Successfully cracked. 
 **Thoughts:** This SHA1 hash was successfully cracked using the RockYou wordlist, indicating the effectiveness of dictionary attacks against SHA1.
 
@@ -31,7 +31,7 @@ hashcat -m 100 -a 0 hash.txt /usr/local/bin/rockyou.txt
 ```
 hashcat -m 1400 -a 0 hash.txt /usr/local/bin/rockyou.txt
 ```
-![img](https://i.imgur.com/0uElyjB.png)
+![img](/assets/img/uploads/0uElyjB.png)
 **Outcome:** Successfully cracked. 
 **Thoughts:** This SHA256 hash was cracked using the RockYou wordlist, showing that even stronger hashes can be cracked if weak passwords are used.
 
@@ -47,7 +47,7 @@ Its so long to crack i forgot to screenshot this one HAHAHAHAHAHAH, the answer f
 ```
 hashcat -m 900 -a 0 hash.txt /usr/local/bin/rockyou.txt
 ```
-![img](https://i.imgur.com/dLttZCr.png)
+![img](/assets/img/uploads/dLttZCr.png)
 **Outcome:** Successfully cracked. 
 **Thoughts:** This MD4 hash was cracked, indicating that while MD4 is weak, it can still be vulnerable to a good dictionary attack.
 
@@ -55,7 +55,7 @@ hashcat -m 900 -a 0 hash.txt /usr/local/bin/rockyou.txt
 ```
 hashcat -m 1400 -a 0 hash.txt /usr/local/bin/rockyou.txt
 ```
-![img](https://i.imgur.com/kbubX0D.png)
+![img](/assets/img/uploads/kbubX0D.png)
 **Outcome:** Successfully cracked. 
 **Thoughts:** This SHA256 hash was cracked, indicating that even stronger hashes can be vulnerable to dictionary attacks if weak passwords are used.
 
@@ -63,7 +63,7 @@ hashcat -m 1400 -a 0 hash.txt /usr/local/bin/rockyou.txt
 ```
 hashcat -m 1000 -a 0 hash.txt /usr/local/bin/rockyou.txt
 ```
-![img](https://i.imgur.com/KYz7MzN.png)
+![img](/assets/img/uploads/KYz7MzN.png)
 **Outcome:** Successfully cracked. 
 **Thoughts:** This NTLM hash was cracked using the RockYou wordlist, showing the vulnerability of NTLM hashes, especially with commonly used passwords.
 
@@ -73,7 +73,7 @@ Salt: aReallyHardSalt
 ```
 hashcat -m 1800 hash.txt /usr/local/bin/rockyou.txt
 ```
-![img](https://i.imgur.com/KEQCL3H.png)
+![img](/assets/img/uploads/KEQCL3H.png)
 **Outcome:** Successfully cracked. 
 **Thoughts:** This SHA512crypt hash was successfully cracked, showing that even with a strong algorithm, the use of a weak password makes it vulnerable.
 

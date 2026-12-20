@@ -1,26 +1,17 @@
+{% comment %}
+  Emit each pinned CDN file as its own script tag with a Subresource Integrity
+  hash. The previous version used jsDelivr's /combine/ endpoint to concatenate
+  them into one request - but the bytes that endpoint returns vary between edge
+  fetches, so a single integrity hash for the combined bundle is not reliable.
+  Individually versioned files are immutable and hash stably.
+{% endcomment %}
+
 {% assign urls = include.urls | split: ',' %}
 
-{% assign combined_urls = nil %}
-
-{% assign domain = 'https://cdn.jsdelivr.net/' %}
-
 {% for url in urls %}
-  {% if url contains domain %}
-    {% assign url_snippet = url | slice: domain.size, url.size %}
-
-    {% if combined_urls %}
-      {% assign combined_urls = combined_urls | append: ',' | append: url_snippet %}
-    {% else %}
-      {% assign combined_urls = domain | append: 'combine/' | append: url_snippet %}
-    {% endif %}
-
-  {% elsif url contains '//' %}
-    <script src="{{ url }}"></script>
+  {% if url contains '//' %}
+    <script src="{{ url }}"{% include sri-attrs.html url=url %}></script>
   {% else %}
     <script src="{{ url | relative_url }}"></script>
   {% endif %}
 {% endfor %}
-
-{% if combined_urls %}
-  <script src="{{ combined_urls }}"></script>
-{% endif %}

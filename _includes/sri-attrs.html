@@ -1,0 +1,2 @@
+{%- assign _hit = site.data.sri.assets | where: "url", include.url | first -%}
+{%- if _hit %} integrity="{{ _hit.integrity }}" crossorigin="anonymous"{% endif -%}

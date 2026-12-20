@@ -11,6 +11,15 @@
     content="width=device-width, user-scalable=no initial-scale=1, shrink-to-fit=no, viewport-fit=cover"
   >
 
+  <!-- Content Security Policy: no third-party script/style beyond the pinned CDN,
+       images only from this origin. 'unsafe-inline' is required because the theme
+       emits inline scripts (search bootstrap, structured data). -->
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com; font-src 'self' data: https://cdn.jsdelivr.net https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'; upgrade-insecure-requests"
+  >
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
   {% capture seo_tags %}
     {% seo title=false %}
   {% endcapture %}
@@ -69,24 +78,29 @@
   {% endif %}
 
   <!-- Bootstrap -->
-  <link rel="stylesheet" href="{{ site.data.origin[type].bootstrap.css | relative_url}}">
+  {% assign _u = site.data.origin[type].bootstrap.css %}
+  <link rel="stylesheet" href="{{ _u | relative_url }}"{% include sri-attrs.html url=_u %}>
 
   <!-- Font Awesome -->
-  <link rel="stylesheet" href="{{ site.data.origin[type].fontawesome.css | relative_url }}">
+  {% assign _u = site.data.origin[type].fontawesome.css %}
+  <link rel="stylesheet" href="{{ _u | relative_url }}"{% include sri-attrs.html url=_u %}>
 
   <link rel="stylesheet" href="{{ '/assets/css/:THEME.css' | replace: ':THEME', site.theme | relative_url }}">
 
   {% if site.toc and page.toc %}
-    <link rel="stylesheet" href="{{ site.data.origin[type].toc.css | relative_url }}">
+    {% assign _u = site.data.origin[type].toc.css %}
+    <link rel="stylesheet" href="{{ _u | relative_url }}"{% include sri-attrs.html url=_u %}>
   {% endif %}
 
   {% if page.layout == 'post' or page.layout == 'page' or page.layout == 'home' %}
-    <link rel="stylesheet" href="{{ site.data.origin[type]['lazy-polyfill'].css | relative_url }}">
+    {% assign _u = site.data.origin[type]['lazy-polyfill'].css %}
+    <link rel="stylesheet" href="{{ _u | relative_url }}"{% include sri-attrs.html url=_u %}>
   {% endif %}
 
   {% if page.layout == 'page' or page.layout == 'post' %}
     <!-- Manific Popup -->
-    <link rel="stylesheet" href="{{ site.data.origin[type].magnific-popup.css | relative_url }}">
+    {% assign _u = site.data.origin[type].magnific-popup.css %}
+    <link rel="stylesheet" href="{{ _u | relative_url }}"{% include sri-attrs.html url=_u %}>
   {% endif %}
 
   <!-- JavaScript -->
